@@ -2,7 +2,12 @@
 
 [WitchDrawer](https://github.com/witchscottishfoldcat/WitchDrawer) 的官方插件目录和开发示例。时钟、性能组件等扩展通过原生 WPF 按需安装。
 
-本仓库对应正在开发的插件 API v1；已发布的旧版 WitchDrawer 尚未包含插件入口。当前已收录 [桌面时钟 v1.0.0](https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/tag/witchdrawer.clock-v1.0.0)，在支持插件的开发版中刷新插件中心即可安装。也可以下载 Release ZIP，通过「安装本地插件」导入。
+在支持插件 API v1 的 WitchDrawer 1.4.4 或更高版本中，打开「插件中心」并刷新目录即可安装。也可以下载下方版本页面中的 ZIP，通过「安装本地插件」导入。更新已有插件时，先停用再更新，完成后重新启用。
+
+| 插件 | 版本 | 功能 |
+| --- | --- | --- |
+| 桌面时钟 | [v1.2.0](https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/tag/witchdrawer.clock-v1.2.0) | 时间、日期与今日进度 |
+| 性能监控 | [v1.1.0](https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/tag/witchdrawer.performance-v1.1.0) | CPU、物理内存与最近一分钟的趋势 |
 
 ## 提交插件
 

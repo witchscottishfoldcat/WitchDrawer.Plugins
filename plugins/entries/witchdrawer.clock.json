@@ -2,9 +2,9 @@
   "plugin": {
     "id": "witchdrawer.clock",
     "name": "桌面时钟",
-    "description": "轻量数字时钟，可切换 12/24 小时制和秒数显示。",
+    "description": "精简数字时钟，显示日期与当日进度，支持 12/24 小时制、秒数和实时主题。",
     "author": "Thewitchcat",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "apiVersion": 1,
     "minHostVersion": "1.4.4",
     "repositoryUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins",
@@ -12,6 +12,7 @@
     "entryType": "WitchDrawer.Clock.ClockPlugin",
     "permissions": []
   },
-  "packageUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/download/witchdrawer.clock-v1.0.0/witchdrawer.clock-v1.0.0.zip",
-  "sha256": "a8765c3b68f36f7ac47d8655d40b4df4620bbd4965ba1812ae963577fc0f81de"
+  "packageUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/download/witchdrawer.clock-v1.2.0/witchdrawer.clock-v1.2.0.zip",
+  "sha256": "d632c44a13dfa1ca433269442404300cd4ad865dbcabdcdf04f3682eba614ba4",
+  "screenshotUrl": "https://raw.githubusercontent.com/witchscottishfoldcat/WitchDrawer.Plugins/739e4b17784ab9af5648166bbd96f1063d83863d/docs/images/plugin-widgets-light.png"
 }

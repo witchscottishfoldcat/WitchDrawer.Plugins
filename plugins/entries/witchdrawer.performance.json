@@ -1,0 +1,20 @@
+{
+  "plugin": {
+    "id": "witchdrawer.performance",
+    "name": "性能监控",
+    "description": "轻量 CPU 与物理内存监控，后台每 2 秒采样，显示最近一分钟的趋势。",
+    "author": "Thewitchcat",
+    "version": "1.1.0",
+    "apiVersion": 1,
+    "minHostVersion": "1.4.4",
+    "repositoryUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins",
+    "entryAssembly": "WitchDrawer.Performance.dll",
+    "entryType": "WitchDrawer.Performance.PerformancePlugin",
+    "permissions": [
+      "system-metrics"
+    ]
+  },
+  "packageUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/download/witchdrawer.performance-v1.1.0/witchdrawer.performance-v1.1.0.zip",
+  "sha256": "7a96a8c6edddf171f85ccd7358200652d7a0130273ee9424b8e27c89e9f75b44",
+  "screenshotUrl": "https://raw.githubusercontent.com/witchscottishfoldcat/WitchDrawer.Plugins/739e4b17784ab9af5648166bbd96f1063d83863d/docs/images/plugin-widgets-light.png"
+}

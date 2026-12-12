@@ -5,9 +5,9 @@
       "plugin": {
         "id": "witchdrawer.clock",
         "name": "\u684C\u9762\u65F6\u949F",
-        "description": "\u8F7B\u91CF\u6570\u5B57\u65F6\u949F\uFF0C\u53EF\u5207\u6362 12/24 \u5C0F\u65F6\u5236\u548C\u79D2\u6570\u663E\u793A\u3002",
+        "description": "\u7CBE\u7B80\u6570\u5B57\u65F6\u949F\uFF0C\u663E\u793A\u65E5\u671F\u4E0E\u5F53\u65E5\u8FDB\u5EA6\uFF0C\u652F\u6301 12/24 \u5C0F\u65F6\u5236\u3001\u79D2\u6570\u548C\u5B9E\u65F6\u4E3B\u9898\u3002",
         "author": "Thewitchcat",
-        "version": "1.0.0",
+        "version": "1.2.0",
         "apiVersion": 1,
         "minHostVersion": "1.4.4",
         "maxHostVersion": null,
@@ -16,9 +16,30 @@
         "entryType": "WitchDrawer.Clock.ClockPlugin",
         "permissions": []
       },
-      "packageUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/download/witchdrawer.clock-v1.0.0/witchdrawer.clock-v1.0.0.zip",
-      "sha256": "a8765c3b68f36f7ac47d8655d40b4df4620bbd4965ba1812ae963577fc0f81de",
-      "screenshotUrl": null
+      "packageUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/download/witchdrawer.clock-v1.2.0/witchdrawer.clock-v1.2.0.zip",
+      "sha256": "d632c44a13dfa1ca433269442404300cd4ad865dbcabdcdf04f3682eba614ba4",
+      "screenshotUrl": "https://raw.githubusercontent.com/witchscottishfoldcat/WitchDrawer.Plugins/739e4b17784ab9af5648166bbd96f1063d83863d/docs/images/plugin-widgets-light.png"
+    },
+    {
+      "plugin": {
+        "id": "witchdrawer.performance",
+        "name": "\u6027\u80FD\u76D1\u63A7",
+        "description": "\u8F7B\u91CF CPU \u4E0E\u7269\u7406\u5185\u5B58\u76D1\u63A7\uFF0C\u540E\u53F0\u6BCF 2 \u79D2\u91C7\u6837\uFF0C\u663E\u793A\u6700\u8FD1\u4E00\u5206\u949F\u7684\u8D8B\u52BF\u3002",
+        "author": "Thewitchcat",
+        "version": "1.1.0",
+        "apiVersion": 1,
+        "minHostVersion": "1.4.4",
+        "maxHostVersion": null,
+        "repositoryUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins",
+        "entryAssembly": "WitchDrawer.Performance.dll",
+        "entryType": "WitchDrawer.Performance.PerformancePlugin",
+        "permissions": [
+          "system-metrics"
+        ]
+      },
+      "packageUrl": "https://github.com/witchscottishfoldcat/WitchDrawer.Plugins/releases/download/witchdrawer.performance-v1.1.0/witchdrawer.performance-v1.1.0.zip",
+      "sha256": "7a96a8c6edddf171f85ccd7358200652d7a0130273ee9424b8e27c89e9f75b44",
+      "screenshotUrl": "https://raw.githubusercontent.com/witchscottishfoldcat/WitchDrawer.Plugins/739e4b17784ab9af5648166bbd96f1063d83863d/docs/images/plugin-widgets-light.png"
     }
   ]
 }
