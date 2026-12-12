@@ -23,13 +23,24 @@
 
 ## 目录结构
 
+桌面时钟和性能监控共用进度环与数字样式，颜色随宿主主题变化。时钟支持切换 12/24 小时制、隐藏秒数和日期，右侧显示今日进度。性能监控每 2 秒在后台采集 CPU 和物理内存占用，显示近 60 秒的趋势，停用后释放查询。两个插件均无新增第三方运行时依赖。
+
+[浅色预览](docs/images/plugin-widgets-light.png) · [深色预览](docs/images/plugin-widgets-dark.png)
+
+```powershell
+.\tools\Pack-Plugin.ps1 -Project plugins\samples\Performance\WitchDrawer.Performance.csproj
+```
+
 | 路径 | 用途 |
 | --- | --- |
 | `plugins/entries/` | 经 PR 审核的插件条目 |
 | `plugins/catalog.json` | 应用读取的目录，由工具生成 |
 | `plugins/templates/` | 投稿条目模板 |
 | `plugins/samples/Clock/` | 可打包的原生 WPF 时钟示例 |
+| `plugins/samples/Performance/` | CPU/物理内存监控与轻量趋势图 |
+| `plugins/samples/Shared/` | 编译进两个插件的进度环与布局源码 |
 | `src/WitchDrawer.PluginSdk/` | 插件 API v1 合约 |
+| `src/WitchDrawer.Native/Metrics/` | 源文件链接到性能插件的 Windows 原生采集器 |
 | `tools/Pack-Plugin.ps1` | 本地打包脚本，输出 ZIP 和 SHA-256 |
 | `tools/PluginCatalog/` | 无第三方依赖的目录检查工具 |
 
